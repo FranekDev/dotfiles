@@ -1,0 +1,27 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Prompt style: {katalog} git:({branch}) ➜
+format = '$directory$git_branch$git_status$character'
+
+add_newline = false
+
+[directory]
+format = '[$path]($style) '
+style = 'bold #E4E4E7'
+truncation_length = 1
+truncate_to_repo = true
+truncation_symbol = ''
+
+[git_branch]
+format = '[git:\(](bold #FBBF24)[$branch](bold #FDE68A)[\)](bold #FBBF24) '
+
+[git_status]
+format = '[$all_status$ahead_behind]($style) '
+style = '#F87171'
+
+[character]
+success_symbol = '[➜](#4ADE80)'
+error_symbol = '[➜](#F87171)'
+
+[package]
+disabled = true
